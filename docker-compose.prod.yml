@@ -1,6 +1,8 @@
 services:
   # SpecKit planning service (existing)
   speckit:
+    # A ceiling, not yet measured: a container with none can take the whole machine.
+    mem_limit: 2g
     image: python:3.12-slim
     volumes:
       - .:/workspace
